@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ghuri Club</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@400;700;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">
+      <img src="assets/logo.svg" alt="" width="32">
+      Ghuri Club
+    </a>
+    <nav>
+      <ul>
+        <li><a href="#story">Story</a></li>
+        <li><a href="#kites">Kites</a></li>
+        <li><a href="#workshops">Workshops</a></li>
+        <li><a href="#media">Media</a></li>
+        <li><a href="#join">Join</a></li>
+        <li><a href="rules.html">Safety rules</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero">
+      <h1>Fly a paper kite over Old Dhaka</h1>
+      <p>Build your own kite in January, then fly it from our rooftop.</p>
+      <div class="actions">
+        <a class="button" href="#join">Save my spot</a>
+        <button class="button" type="button">Release a kite</button>
+      </div>
+    </section>
+
+    <section id="story">
+      <h2>One day a year, the sky fills up</h2>
+      <p>Every <strong>14 January</strong>, families in Old Dhaka climb to their rooftops for <em>Shakrain</em>, the kite festival. You can see <mark>hundreds of kites</mark> from one roof.</p>
+
+      <h3>What you need</h3>
+      <ul>
+        <li>Thin paper</li>
+        <li>Two bamboo sticks</li>
+        <li>Glue and cotton string</li>
+      </ul>
+
+      <h3>How to launch</h3>
+      <ol>
+        <li>Stand with the wind behind you.</li>
+        <li>Let a friend hold the kite.</li>
+        <li>Pull the string as they let go.</li>
+      </ol>
+    </section>
+
+    <section id="kites">
+      <h2>Pick your kite</h2>
+
+      <div class="cards">
+      <article class="card">
+        <img src="assets/petkati.svg" alt="Pink and yellow paper kite" width="120">
+        <h3>Petkati</h3>
+        <p>Two colours that meet at the middle.</p>
+        <p class="price">৳40</p>
+        <a href="#join">Choose Petkati</a>
+      </article>
+
+      <article class="card">
+        <img src="assets/chandiyal.svg" alt="Green paper kite with a white moon" width="120">
+        <h3>Chandiyal</h3>
+        <p>A white moon you can spot from far away.</p>
+        <p class="price">৳50</p>
+        <a href="#join">Choose Chandiyal</a>
+      </article>
+
+      <article class="card">
+        <img src="assets/chokhdar.svg" alt="Yellow paper kite with two eyes" width="120">
+        <h3>Chokhdar</h3>
+        <p>Two big eyes that look back at you.</p>
+        <p class="price">৳50</p>
+        <a href="#join">Choose Chokhdar</a>
+      </article>
+
+      <article class="card">
+        <img src="assets/maladar.svg" alt="Orange kite with a white garland" width="120">
+        <h3>Maladar</h3>
+        <p>A paper garland hangs from side to side.</p>
+        <p class="price">৳60</p>
+        <a href="#join">Choose Maladar</a>
+      </article>
+      </div>
+    </section>
+
+    <section id="workshops">
+      <h2>Workshops</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Paper and bamboo</h3>
+          <p>8 January</p>
+          <a href="#join">Book</a>
+        </article>
+        <article class="card">
+          <h3>Tails and strings</h3>
+          <p>9 January</p>
+          <a href="#join">Book</a>
+        </article>
+        <article class="card">
+          <h3>First flight</h3>
+          <p>12 January</p>
+          <a href="#join">Book</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="media">
+      <h2>See it, hear it, find it</h2>
+      <video src="assets/kites.mp4" poster="assets/kites.jpg" controls muted loop></video>
+      <audio src="assets/wind.mp3" controls></audio>
+      <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Kite flying video" allowfullscreen></iframe>
+      <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=90.395,23.703,90.420,23.718" title="Map of Old Dhaka" loading="lazy"></iframe>
+    </section>
+
+    <section id="join">
+      <h2>Save your spot on the roof</h2>
+
+      <form>
+        <label for="name">Your name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+        <label for="kite">Kite</label>
+        <select id="kite" name="kite">
+          <option value="petkati">Petkati</option>
+          <option value="chandiyal">Chandiyal</option>
+          <option value="chokhdar">Chokhdar</option>
+          <option value="maladar">Maladar</option>
+        </select>
+
+        <label for="workshop">Workshop</label>
+        <select id="workshop" name="workshop">
+          <option value="paper">Paper and bamboo</option>
+          <option value="tails">Tails and strings</option>
+          <option value="flight">First flight</option>
+        </select>
+
+        <p>Have you flown a kite before?</p>
+        <label><input type="radio" name="level" value="new"> This is my first time</label>
+        <label><input type="radio" name="level" value="some"> Yes, a few times</label>
+
+        <label><input type="checkbox" name="rules" required> I have read the safety rules</label>
+
+        <label for="note">Anything we should know?</label>
+        <textarea id="note" name="note" rows="3"></textarea>
+
+        <button class="button" type="submit">Save my spot</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <h2>Ghuri Club</h2>
+    <p>An imaginary kite club, made for practice.</p>
+    <address>Old Dhaka, Bangladesh<br><a href="mailto:hello@ghuri.example">hello@ghuri.example</a></address>
+  </footer>
+</body>
+</html>

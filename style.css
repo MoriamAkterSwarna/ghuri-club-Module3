@@ -1,0 +1,230 @@
+/* Whole page */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Anek Bangla", Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.5;
+  color: #14213d;
+}
+
+section {
+  padding: 60px 24px;
+}
+
+/* Text */
+h1, h2, h3, p {
+  margin-bottom: 12px;
+}
+
+h1 {
+  font-size: 56px;
+  font-weight: 800;
+  line-height: 1.1;
+  color: white;
+}
+
+h2, h3 {
+  color: #1e66c9;
+}
+
+h2 {
+  font-size: 36px;
+}
+
+/* Button */
+.button {
+  display: inline-block;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 30px;
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.5;
+  text-decoration: none;
+  color: #14213d;
+  background-color: #ffc21a;
+}
+
+/* Header and footer */
+header, footer {
+  padding: 16px 24px;
+  color: white;
+  background-color: #14213d;
+}
+
+header a {
+  color: white;
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  list-style: none;
+}
+
+header a {
+  text-decoration: none;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Hero */
+#hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  text-align: center;
+  padding-bottom: 180px;
+  color: white;
+  background-color: #1e66c9;
+  background-image: url("assets/rooftops.svg");
+  background-repeat: repeat-x;
+  background-position: bottom;
+  background-size: auto 120px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+/* Story */
+#story {
+  background-color: #fff8e1;
+}
+
+#story ul, #story ol {
+  margin-bottom: 24px;
+  padding-left: 24px;
+}
+
+/* Kite cards */
+#kites {
+  background-color: #e6f1fb;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  width: 240px;
+  padding: 20px;
+  border: 1px solid lightgray;
+  border-radius: 16px;
+  background-color: white;
+  box-shadow: 0 8px 24px lightgray;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card img {
+  margin: 0 auto 12px;
+}
+
+.card p {
+  color: dimgray;
+}
+
+.card .price {
+  font-size: 26px;
+  font-weight: 800;
+  color: #14213d;
+}
+
+.card a {
+  margin-top: auto;
+}
+
+/* Form */
+form {
+  max-width: 420px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+}
+
+input[type="text"], input[type="email"], select, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid gray;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+textarea {
+  font-family: inherit;
+}
+
+/* Media */
+video, iframe {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  aspect-ratio: 16 / 9;
+  border: none;
+  margin-bottom: 16px;
+}
+
+audio {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  margin-bottom: 16px;
+}
+
+/* Footer */
+footer h2 {
+  color: white;
+}
+
+footer a {
+  color: white;
+}
+
+address {
+  font-style: normal;
+}
+
+/* Safety rules page */
+.rules ol {
+  padding-left: 24px;
+}
